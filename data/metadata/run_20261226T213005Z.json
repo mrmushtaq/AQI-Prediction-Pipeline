@@ -1,0 +1,9 @@
+{
+  "run_time": "2026-12-26T21:30:05.180815+00:00",
+  "city": "Sukkur",
+  "weather_source": "OpenWeather",
+  "aqi_source": "AQICN-geo",
+  "records": 1,
+  "status": "SUCCESS",
+  "error": null
+}
